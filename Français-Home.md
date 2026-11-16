@@ -22,10 +22,12 @@ Carte en temps réel, supervision et **administration à distance** d'un réseau
 ## Administrer
 - [[Programmation à distance|Français-Programmation à distance]] : réglages Meshtastic par LoRa, lecture ciblée, modèles, favoris, firmware 2.8.
 - [[Signalements|Français-Signalements]] : route inondée, arbre tombé… posé sur la carte et envoyé en LoRa (point de passage Meshtastic compatible Bipper / GerMaCrise, message MeshCore).
+- [[Faire grandir le réseau|Français-Faire grandir le réseau]] : repérer les nœuds réglés sur un autre preset et les inviter, page publique « Rejoindre le réseau » avec QR du canal, règles et relais.
 - [[Équipes|Français-Équipes]] : canal chiffré par équipe, posé ou retiré à distance sur les nœuds des intervenants, nouvelle clé, équivalent en ligne de commande.
 - [[MeshCore|Français-MeshCore]] : companion, répéteurs, traces, régions, republication MQTT.
 - [[Comptes et sécurité|Français-Comptes et sécurité]] : rôles, gestionnaires de secteur, double authentification, journal.
 - [[Archive PostgreSQL|Français-Archive PostgreSQL]] : historique complet, conservation, taille maximale.
+- [[Domotique et supervision|Français-Domotique et supervision]] : Home Assistant, Node-RED (y compris envoyer un message LoRa), Prometheus / Grafana pour surveiller les relais, modules Wi-Fi retrouvés par mDNS.
 
 ## Aide
 
