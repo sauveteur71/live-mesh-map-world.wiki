@@ -12,6 +12,8 @@ Carte en temps réel, supervision et **administration à distance** d'un réseau
 3. [[Connecter un module|Français-Connecter un module]] : Bluetooth, USB ou adresse IP, et l'[[Agent|Français-Agent]].
 4. Découvrir [[La carte|Français-La carte]].
 
+📸 **[[Aperçu en images|Français-Aperçu-en-images]]** : les principaux écrans en 17 captures.
+
 ## Utiliser la carte
 - [[La carte|Français-La carte]] : nœuds, liaisons, couches, parcours d'un message, rejeu.
 - [[Messages|Français-Messages]] : envoi, accusés, non lus, sons, alertes.
