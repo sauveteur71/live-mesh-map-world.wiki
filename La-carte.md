@@ -17,7 +17,7 @@
 ## Nodes and networks
 - **Meshtastic / MeshCore / Both** selector at the top of the panel. When switching network, the other network's traces are cleared.
 - **Legend and filters**: relays, clients, mute clients, trackers, unknown, inactive, MQTT gateways online, nodes in alert.
-- Area shown (menu at the top): the department, the department and its neighbours, a **French region** or the whole of France. The choice is kept between visits. You only see what the map receives: your MQTT broker's reach and, for MeshCore, the “Packets kept” setting (department, neighbours or national).
+- Area shown (menu at the top): the department, the department and its neighbours, a **French region** or the whole of France. Map set outside France (a world square, e.g. “40°N–41°N · 75°W–74°W”): the map area or **Whole map**, which frames every known node (world view if there is none); no French regions or departments. The choice is kept between visits. You only see what the map receives: your MQTT broker's reach and, for MeshCore, the “Packets kept” setting (department, neighbours or national).
 - Click on a node: **detailed sheet** (info, telemetry, neighbours, “heard by”, frames, inferred configuration, range test) and a **Statistics** tab: activity hour by hour over 1 to 30 days, packet types, SNR received directly, hop count to arrive, receivers that hear it most.
 
 ## Links
@@ -67,7 +67,7 @@ A public page (no messages or exact positions of private individuals) can be sha
 - The link to the full map (administration) only appears to logged-in administrators.
 
 ## Donor wall
-A **discreet banner** at the top of the map and of the public page (💜) thanks those who support the project: shortened name (“42BAR***”), country and, only if the administrator chooses so, the amount. Every visitor can close it with ✕ (it no longer comes back in that browser). Everything is **off by default**: nothing shows until a source is enabled.
+A **discreet banner** at the top of the map and of the public page (💜) thanks those who support the project: name (as typed by the administrator for HelloAsso, shortened for GitHub Sponsors), country and, only if the administrator chooses so, the amount. Every visitor can close it with ✕ (it no longer comes back in that browser). Everything is **off by default**: nothing shows until a source is enabled.
 
 Settings: *Tools › 📤 Public map and exports › Donor wall* (administrator). Two independent sources:
 - **HelloAsso** (donations to the Radio-club du Velay association): HelloAsso does not say whether a donor agrees to be shown publicly, so **no donation appears automatically**. The administrator adds each donation by hand (name or nickname, country, amount), with the mandatory **“The donor agreed to be shown on the map”** box; an entry is removed with one click. The API credentials (created on admin.helloasso.com, API section) only serve to check that the access to the form works.
